@@ -4,9 +4,11 @@
 **A Digital Chemistry Reference for Junior Laboratory Researchers**
 
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](#license)
+
 [![Elements](https://img.shields.io/badge/Elements-118-00A86B?style=for-the-badge)](#periodic-table)
-[![Deployment](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/)
+
 [![Project](https://img.shields.io/badge/Project-NorthBright%20Digital%20U.S.-1565C0?style=for-the-badge)](#project-information)
+
 [![Audience](https://img.shields.io/badge/Audience-Junior%20Researchers-7B1FA2?style=for-the-badge)](#intended-audience)
 
 ---
